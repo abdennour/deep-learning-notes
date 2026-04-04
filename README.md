@@ -32,10 +32,14 @@
 | | 02 | [Deep ConvNets — Case Studies](04-convolutional-neural-networks/02-deep-convnets-case-studies/) |
 | | 03 | [Detection Algorithms](04-convolutional-neural-networks/03-detection-algorithms/) |
 | | 04 | [Face Recognition & Neural Style Transfer](04-convolutional-neural-networks/04-face-recognition-neural-style-transfer/) |
+| **05 — Sequence Models** | 01 | [Recurrent Neural Networks](05-sequence-models/01-recurrent-neural-networks/) |
+| | 02 | [NLP & Word Embeddings](05-sequence-models/02-nlp-word-embeddings/) |
+| | 03 | [Sequence Models & Attention Mechanism](05-sequence-models/03-sequence-models-attention/) |
+| | 04 | [Transformer Network](05-sequence-models/04-transformer-network/) |
 
 <div dir="rtl">
 
-> ⏳ الدورات المتبقية (Course 1: Neural Networks & Deep Learning، Course 5: Sequence Models) ستُضاف لاحقاً.
+> ⏳ الدورات المتبقية (Course 1: Neural Networks & Deep Learning) ستُضاف لاحقاً.
 
 ---
 
